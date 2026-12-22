@@ -69,7 +69,9 @@ relM = M.apply(lambda s: np.sort(s.fillna(999).values)[int(np.ceil(.8 * len(s) -
 doyP = rel2.map(lambda k: pd.Timestamp(2001, int(k) // 3 + 1, 1 + 10 * (int(k) % 3)).dayofyear)
 M0 = pd.DataFrame({p: {y: met_rule(g[p].values, P.DOY[g.index].values, longest=99) for y, g in daily.groupby(P.YEAR)} for p in T.index})
 rel0 = M0.apply(lambda s: np.sort(s.fillna(999).values)[int(np.ceil(.8 * len(s) - 1e-9)) - 1])
-out["met_agency_rule"] = dict(days_later_from_the_20mm_test_alone=float((rel0 - doyP).mean()), no_onset=int(M.isna().sum().sum()), area_rank_r_with_main=float(stats.spearmanr(relM, T.reliable)[0]), mean_days_later_than_main_rule_same_product=float((relM - doyP)[relM < 999].mean()),
+MF = pd.DataFrame({p: {y: met_rule(g[p].values, P.DOY[g.index].values, first=32) for y, g in daily.groupby(P.YEAR)} for p in T.index})
+relF = MF.apply(lambda s: np.sort(s.fillna(999).values)[int(np.ceil(.8 * len(s) - 1e-9)) - 1])      # Thompson et al. (2024) search from 1 February
+out["met_agency_rule"] = dict(days_later_when_searched_from_1_february=float((relF - doyP).mean()), days_later_from_the_20mm_test_alone=float((rel0 - doyP).mean()), no_onset=int(M.isna().sum().sum()), area_rank_r_with_main=float(stats.spearmanr(relM, T.reliable)[0]), mean_days_later_than_main_rule_same_product=float((relM - doyP)[relM < 999].mean()),
     year_rank_r_same_product=float(stats.spearmanr(yr(M), yr(OP))[0]), trend_days_per_decade=float(stats.linregress(YEARS, M.mean(axis=1)).slope * 10), trend_p=float(stats.linregress(YEARS, M.mean(axis=1)).pvalue))
 
 # Q4  Does the 90% result depend on which years were held out?
@@ -103,6 +105,16 @@ tam = O.loc[1986:2010, "GH0812"] * 10
 res = m - np.polyval(np.polyfit(YEARS, m, 1), YEARS)
 out["trend"] = dict(periods=tr, tamale_1986_2010=[float(stats.linregress(tam.index, tam).slope * 10), float(stats.linregress(tam.index, tam).pvalue)],
     theil_sen=float(stats.theilslopes(m, YEARS)[0] * 10), lag1_autocorrelation=float(np.corrcoef(res[:-1], res[1:])[0, 1]), without_1987_2015=float(stats.linregress(m.drop([1987, 2015]).index, m.drop([1987, 2015])).slope * 10))
+
+# Q7b  Do single-station trends reported elsewhere appear here, and has CHIRPS drifted against MERRA-2 as gauges were lost?
+def line(s):
+    f = stats.linregress(s.index, s); h = stats.t.ppf(.975, len(s) - 2) * f.stderr
+    return [float(v * 10) for v in (f.slope, f.slope - h, f.slope + h)] + [float(f.pvalue)]
+STN = {"Tamale": "GH0812", "Wa": "GH1310", "Navrongo": "GH1210"}
+out["station_trends_days_per_decade_lo_hi_p"] = {f"{n} {a}-{b}": line(O.loc[a:b, p] * 10) for n, p in STN.items() for a, b in ((1981, 2016), (1986, 2010), (1981, 2026))}
+drift = (O.mean(axis=1) - OP.mean(axis=1)) * 10
+out["chirps_minus_merra2_onset"] = dict(trend_lo_hi_p=line(drift), mean_before_2004=float(drift.loc[:2003].mean()), mean_from_2004=float(drift.loc[2004:].mean()),
+    year_r_before_2004=float(stats.spearmanr(O.mean(axis=1).loc[:2003], OP.mean(axis=1).loc[:2003])[0]), year_r_from_2004=float(stats.spearmanr(O.mean(axis=1).loc[2004:], OP.mean(axis=1).loc[2004:])[0]))
 
 # Q8  Is the vegetation match real?  It should vanish when green-up is paired with the next year's rain
 a, g = yr(O.loc[G.index]), yr(G)
