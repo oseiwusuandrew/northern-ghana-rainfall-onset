@@ -1,0 +1,10 @@
+{
+ "train_rows": 1450,
+ "test_rows": 800,
+ "first_train_year": 1982,
+ "ridge_alpha": 17.0125,
+ "lasso_alpha": 0.2259,
+ "days_later_per_degree_north": 15.5629,
+ "train_r2_latitude": 0.3679,
+ "mean_correlation_between_areas": 0.3512
+}

@@ -1,0 +1,144 @@
+{
+ "gauge_means": {
+  "mean_difference": -1.6,
+  "mean_abs_difference": 2.4,
+  "r": 0.968
+ },
+ "second_product": {
+  "annual_rain_ratio": 1.095,
+  "no_onset": 0,
+  "area_rank_r": 0.765,
+  "mean_gap_days": -3.6,
+  "within_one_dekad": 0.9,
+  "year_rank_r": 0.698,
+  "trend_days_per_decade": -0.617,
+  "trend_p": 0.624
+ },
+ "met_agency_rule": {
+  "days_later_from_the_20mm_test_alone": 23.04,
+  "no_onset": 0,
+  "area_rank_r_with_main": 0.766,
+  "mean_days_later_than_main_rule_same_product": 25.92,
+  "year_rank_r_same_product": 0.707,
+  "trend_days_per_decade": -1.099,
+  "trend_p": 0.551
+ },
+ "other_splits": {
+  "blocks": {
+   "1981-1990": 0.79,
+   "1991-1999": 0.938,
+   "2000-2008": 0.818,
+   "2009-2017": 0.871,
+   "2018-2026": 0.956
+  },
+  "mean": 0.874,
+  "forward": {
+   "train to 1995": 0.894,
+   "train to 2000": 0.869,
+   "train to 2005": 0.874,
+   "train to 2010": 0.904,
+   "train to 2015": 0.955
+  }
+ },
+ "dry_spell": {
+  "thresholds_all_years": {
+   "5": [
+    0.04,
+    0.014
+   ],
+   "10": [
+    0.138,
+    0.065
+   ],
+   "15": [
+    0.322,
+    0.171
+   ],
+   "20": [
+    0.533,
+    0.35
+   ]
+  },
+  "unseen_years_10mm": [
+   0.151,
+   0.045
+  ],
+  "difference_ci": [
+   0.037,
+   0.174
+  ]
+ },
+ "season_left": {
+  "usual": 172.16,
+  "reliable": 161.56,
+  "shortest_area": 130.0,
+  "onset_vs_season_total_r": 0.034
+ },
+ "trend": {
+  "periods": {
+   "1981-2026": [
+    -0.3,
+    0.766
+   ],
+   "1986-2010": [
+    -0.78,
+    0.766
+   ],
+   "1991-2026": [
+    0.1,
+    0.938
+   ],
+   "2001-2026": [
+    -2.33,
+    0.275
+   ],
+   "1981-2019": [
+    0.59,
+    0.665
+   ]
+  },
+  "tamale_1986_2010": [
+   -0.077,
+   0.981
+  ],
+  "theil_sen": -0.462,
+  "lag1_autocorrelation": -0.227,
+  "without_1987_2015": -0.055
+ },
+ "vegetation_placebo": {
+  "all_lags": {
+   "-6": 0.174,
+   "-5": 0.083,
+   "-4": -0.43,
+   "-3": -0.006,
+   "-2": -0.096,
+   "-1": -0.21,
+   "0": 0.593,
+   "1": -0.502,
+   "2": -0.316,
+   "3": 0.361,
+   "4": -0.067,
+   "5": -0.215,
+   "6": -0.344
+  },
+  "circular_shifts_as_high": 0,
+  "shifts": 23,
+  "same_year": 0.593,
+  "next_years_rain": -0.502,
+  "last_years_rain": -0.21
+ },
+ "area_size": {
+  "r_with_date": -0.526,
+  "r_after_latitude": -0.217,
+  "p_after_latitude": 0.13
+ },
+ "leave_one_year_out": {
+  "area average": 11.776,
+  "latitude": 11.724,
+  "seven predictors": 11.903,
+  "difference_ci": [
+   -0.285,
+   0.541
+  ]
+ }
+}

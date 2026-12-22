@@ -1,0 +1,8 @@
+predictor,multiple,ridge,lasso
+latitude,12.945,12.52,12.315
+longitude,1.887,1.819,1.531
+jan_feb_rain_mm,-0.707,-0.907,-0.561
+last_years_start,-2.635,-2.441,-1.937
+pacific_nino,-0.578,-0.571,-0.285
+north_atlantic,-2.682,-2.62,-2.478
+south_atlantic,0.765,0.73,0.352

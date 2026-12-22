@@ -1,0 +1,22 @@
+{
+ "silhouette": {
+  "2": 0.421,
+  "3": 0.4115,
+  "4": 0.3808,
+  "5": 0.2904,
+  "6": 0.2905,
+  "7": 0.2821
+ },
+ "zones": 2,
+ "agreement_with_hierarchical": 0.7698,
+ "agreement_when_years_resampled": [
+  0.8432,
+  0.5686
+ ],
+ "agreement_with_regions": 0.2823,
+ "pca_share_first_two": [
+  0.6973,
+  0.162
+ ],
+ "pc1_vs_reliable_date": 0.9116
+}

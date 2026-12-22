@@ -1,0 +1,51 @@
+pcode,district,region,zone,reliable_dates
+GH0803,Kpandai,Northern,1,1-10 Apr
+GH0804,Kumbungu,Northern,1,21-end Apr
+GH0805,Mion,Northern,1,21-end Apr
+GH0807,Nanumba North,Northern,1,11-20 Apr
+GH0808,Nanumba South,Northern,1,11-20 Apr
+GH0809,Saboba,Northern,1,1-10 May
+GH0810,Sagnerigu,Northern,1,21-end Apr
+GH0811,Savelugu,Northern,1,21-end Apr
+GH0812,Tamale Metropolitan,Northern,1,21-end Apr
+GH0813,Tatale Sanguli,Northern,1,11-20 Apr
+GH0814,Tolon,Northern,1,21-end Apr
+GH0815,Yendi Municipal,Northern,1,21-end Apr
+GH0816,Zabzugu,Northern,1,11-20 Apr
+GH1101,Bole,Savannah,1,1-10 Apr
+GH1102,Central Gonja,Savannah,1,11-20 Apr
+GH1104,North East Gonja,Savannah,1,1-10 Apr
+GH1105,North Gonja,Savannah,1,21-end Apr
+GH1106,Sawla-Tuna-Kalba,Savannah,1,21-end Apr
+GH1107,West Gonja,Savannah,1,11-20 Apr
+GH1310,Wa Municipal,Upper West,1,1-10 May
+GH1311,Wa West,Upper West,1,1-10 May
+GH0901,Bunkpurugu Nakpanduri,North East,2,1-10 May
+GH0902,Chereponi,North East,2,1-10 May
+GH0903,East Mamprusi,North East,2,1-10 May
+GH0904,Mamprugu Moagduri,North East,2,1-10 May
+GH0905,West Mamprusi Municipal,North East,2,1-10 May
+GH0801,Gushegu,Northern,2,1-10 May
+GH0802,Karaga,Northern,2,1-10 May
+GH1201,Bawku Municipal,Upper East,2,21-end May
+GH1202,Bawku West,Upper East,2,1-10 May
+GH1203,Binduri,Upper East,2,11-20 May
+GH1205,Bolgatanga Municipal,Upper East,2,1-10 May
+GH1206,Bongo,Upper East,2,11-20 May
+GH1207,Builsa North,Upper East,2,1-10 May
+GH1208,Builsa South,Upper East,2,1-10 May
+GH1209,Garu,Upper East,2,1-10 May
+GH1210,Kasena Nankana East,Upper East,2,11-20 May
+GH1211,Kasena Nankana West,Upper East,2,11-20 May
+GH1212,Nabdam,Upper East,2,1-10 May
+GH1213,Pusiga,Upper East,2,21-end May
+GH1214,Talensi,Upper East,2,1-10 May
+GH1301,Daffiama Bussie Issa,Upper West,2,1-10 May
+GH1302,Jirapa,Upper West,2,1-10 May
+GH1303,Lambussie-Karni,Upper West,2,11-20 May
+GH1304,Lawra,Upper West,2,1-10 May
+GH1305,Nadowli-Kaleo,Upper West,2,1-10 May
+GH1306,Nandom,Upper West,2,11-20 May
+GH1307,Sissala East,Upper West,2,1-10 May
+GH1308,Sissala West,Upper West,2,1-10 May
+GH1309,Wa East,Upper West,2,1-10 May

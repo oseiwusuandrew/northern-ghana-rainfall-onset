@@ -1,0 +1,87 @@
+{
+ "audit": {
+  "size_check_r": 0.998671,
+  "size_check_ratio": [
+   0.934702,
+   0.999608,
+   1.246687
+  ],
+  "districts": 50,
+  "years": 46,
+  "first": "1981-01-01",
+  "last": "2026-12-01",
+  "duplicates": 0,
+  "missing": 0,
+  "negative": 0,
+  "missing_dekads_in_window": 0,
+  "non_final_in_window": 0,
+  "fewest_pixels": 7,
+  "median_pixels": 40.5,
+  "under_4_pixels": []
+ },
+ "no_onset_district_years": 0,
+ "held_out": {
+  "train_years": 30,
+  "test_years": 16,
+  "district": {
+   "started_share": 0.90375,
+   "mean_wait_days": 15.076072,
+   "worst_year_share": 0.46,
+   "worst_year": 2015,
+   "ci95_by_year": [
+    0.831,
+    0.957
+   ]
+  },
+  "region": {
+   "started_share": 0.89875,
+   "mean_wait_days": 18.317107,
+   "worst_year_share": 0.46,
+   "worst_year": 2015
+  },
+  "one_date": {
+   "started_share": 0.92875,
+   "mean_wait_days": 17.375505,
+   "worst_year_share": 0.5,
+   "worst_year": 2015,
+   "date": "1-10 May"
+  },
+  "usual_date": {
+   "started_share": 0.68375,
+   "mean_wait_days": 8.318099,
+   "worst_year_share": 0.26,
+   "worst_year": 2015
+  },
+  "districts_below_70pct": {
+   "district": 2,
+   "region": 6,
+   "one_date": 1
+  },
+  "share_in_training_years": 0.877333,
+  "rolling_from_2001": 0.893846
+ },
+ "risk": {
+  "first_wet_dekad_was_false_start": 0.02,
+  "dry_dekad_if_planted_usual": 0.138261,
+  "dry_dekad_if_planted_reliable": 0.064783,
+  "dry_dekad_if_planted_one_dekad_before_usual": 0.309565
+ },
+ "trend": {
+  "districts_p05": 0,
+  "later": 0,
+  "earlier": 0,
+  "after_fdr": 0,
+  "p_field": 1.0,
+  "range_days_per_decade": [
+   -3.342584,
+   -0.394696,
+   3.058896
+  ]
+ },
+ "vegetation": {
+  "years": 24,
+  "missing": 0,
+  "between_districts_r": 0.89111,
+  "all_regions_r_without_2015": 0.537321
+ }
+}

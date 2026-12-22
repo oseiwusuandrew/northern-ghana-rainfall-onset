@@ -1,0 +1,6 @@
+region,district_started,district_days_waited_after_rain,one_date_started,one_date_days_waited_after_rain
+North East,0.95,12.125,0.95,12.125
+Northern,0.858,17.672,0.938,28.318
+Savannah,0.823,18.031,0.948,31.792
+Upper East,0.966,14.952,0.913,4.479
+Upper West,0.915,10.656,0.915,10.656

@@ -1,0 +1,12 @@
+variation,mean_change_days,same_dekad,within_one_dekad,rank_r
+Main rule,0.0,1.0,1.0,1.0
+Wet dekad 20 mm,-5.8,0.42,1.0,0.882
+Wet dekad 30 mm,8.2,0.32,0.86,0.857
+Follow-up 30 mm,1.6,0.84,1.0,0.953
+Follow-up 40 mm,3.6,0.64,1.0,0.901
+Search from 1 February,0.0,1.0,1.0,1.0
+Search from 1 April,1.4,0.86,1.0,0.99
+Rain cut by 10%,5.0,0.54,0.96,0.874
+Rain raised by 10%,-2.4,0.76,1.0,0.917
+Reliable = 9 years in 10,6.8,0.4,0.92,0.853
+1991-2026 only,-0.6,0.82,1.0,0.95

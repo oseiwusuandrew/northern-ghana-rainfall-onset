@@ -1,0 +1,8 @@
+model,brier,auc,auc_lo95,auc_hi95,late_calls,precision,recall,settings
+Always the 1982-2010 rate,0.209,0.5,0.5,0.5,0,,0.0,
+Logistic regression,0.209,0.488,0.396,0.583,0,,0.0,C=0.001
+Random forest,0.206,0.571,0.467,0.665,0,,0.0,max_depth=2; min_samples_leaf=50
+Support vector machine,0.237,0.553,0.439,0.658,217,0.378,0.347,C=1; gamma=0.01
+K-nearest neighbours,0.209,0.523,0.443,0.595,0,,0.0,n_neighbors=300
+Naive Bayes,0.211,0.505,0.424,0.591,0,,0.0,var_smoothing=1
+Neural network,0.209,0.505,0.407,0.601,0,,0.0,"alpha=100; hidden_layer_sizes=(8,)"
