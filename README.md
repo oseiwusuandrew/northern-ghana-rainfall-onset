@@ -14,7 +14,7 @@ This repository holds the data processing, analysis and manuscript for a study o
 | Dates fixed on 1981 to 2010, applied to 2011 to 2026 | Held in 90% of area-years (95% interval 83 to 96%) |
 | Agreement with published gauge means at five stations | Mean absolute difference of 2.4 days |
 | Dry ten-day period within 30 days of sowing | 14% of years at the median onset date, 6% at D80 |
-| Trend in onset | None detected: -0.3 days per decade (95% interval -2.3 to 1.7) |
+| Trend in onset | None detected across the north: -0.3 days per decade (95% interval -2.3 to 1.7). Published trends for single stations disagree with one another |
 | Late years recognised by the end of February | No improvement on local climatology with seven predictors |
 | Effect of a stricter daily onset rule | D80 about 26 days later |
 
@@ -28,7 +28,7 @@ The last row matters for any use of these dates. D80 depends on the definition o
 | `src/analysis.py` | Onset dates, held-out test, dry spells, trend, vegetation check, sensitivity |
 | `src/regression.py`, `src/classification.py` | Prediction of late years |
 | `src/zones.py` | Rainfall zones |
-| `src/robustness.py` | Gauge comparison, second rainfall product, alternative rule, other splits |
+| `src/robustness.py` | Gauge comparison, second rainfall product, alternative rule, other splits, station trends, drift between products |
 | `src/gauge_check.py` | Completeness of public gauge records |
 | `src/figures.py`, `src/build_site.py` | Figures and interactive map |
 | `outputs/` | Result tables |
