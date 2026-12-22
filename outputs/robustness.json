@@ -15,6 +15,7 @@
   "trend_p": 0.624
  },
  "met_agency_rule": {
+  "days_later_when_searched_from_1_february": 25.66,
   "days_later_from_the_20mm_test_alone": 23.04,
   "no_onset": 0,
   "area_rank_r_with_main": 0.766,
@@ -104,6 +105,74 @@
   "theil_sen": -0.462,
   "lag1_autocorrelation": -0.227,
   "without_1987_2015": -0.055
+ },
+ "station_trends_days_per_decade_lo_hi_p": {
+  "Tamale 1981-2016": [
+   1.377,
+   -3.397,
+   6.151,
+   0.562
+  ],
+  "Tamale 1986-2010": [
+   -0.077,
+   -6.699,
+   6.545,
+   0.981
+  ],
+  "Tamale 1981-2026": [
+   -1.073,
+   -4.156,
+   2.01,
+   0.487
+  ],
+  "Wa 1981-2016": [
+   2.677,
+   -2.512,
+   7.866,
+   0.302
+  ],
+  "Wa 1986-2010": [
+   3.231,
+   -5.613,
+   12.074,
+   0.457
+  ],
+  "Wa 1981-2026": [
+   -0.185,
+   -3.751,
+   3.381,
+   0.917
+  ],
+  "Navrongo 1981-2016": [
+   -2.909,
+   -7.856,
+   2.038,
+   0.24
+  ],
+  "Navrongo 1986-2010": [
+   -7.846,
+   -16.849,
+   1.157,
+   0.085
+  ],
+  "Navrongo 1981-2026": [
+   -2.189,
+   -5.343,
+   0.964,
+   0.169
+  ]
+ },
+ "chirps_minus_merra2_onset": {
+  "trend_lo_hi_p": [
+   0.314,
+   -1.229,
+   1.857,
+   0.684
+  ],
+  "mean_before_2004": 5.417,
+  "mean_from_2004": 7.148,
+  "year_r_before_2004": 0.733,
+  "year_r_from_2004": 0.682
  },
  "vegetation_placebo": {
   "all_lags": {
